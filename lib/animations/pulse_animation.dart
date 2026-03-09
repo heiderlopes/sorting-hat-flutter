@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'dart:math';
 
+import 'package:sorting_hat/animations/glow_effect.dart';
+
 class PulseAnimation extends StatefulWidget {
   const PulseAnimation({super.key, required this.child});
 
